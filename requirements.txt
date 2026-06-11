@@ -1,0 +1,4 @@
+crewai[anthropic]>=1.14,<2
+pydantic>=2.7
+python-dotenv>=1.0
+PyYAML>=6.0

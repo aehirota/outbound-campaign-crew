@@ -1,0 +1,52 @@
+models:
+  planner: anthropic/claude-sonnet-4-6
+  copywriter: anthropic/claude-sonnet-4-6
+  critic: anthropic/claude-sonnet-4-6
+  temperature: 0.4
+
+gate:
+  # Accounts scoring below this are refused — the crew will not write
+  # outbound to an account ARA scored out of ICP, override or not.
+  min_fit_score: 2.0
+
+sequence:
+  touches: [opener, bump, breakup]
+  max_words:
+    opener: 120
+    bump: 80
+    breakup: 60
+  max_claims_per_touch: 3
+  subject_max_chars: 60
+
+revision:
+  max_revisions: 1
+
+guardrail_max_retries: 2
+
+merge_fields:
+  - "{{first_name}}"
+  - "{{company}}"
+
+banned_phrases:
+  - "I hope this email finds you well"
+  - "quick question"
+  - "just following up"
+  - "touching base"
+  - "circle back"
+  - "synergy"
+  - "revolutionize"
+  - "game-changer"
+  - "game changer"
+  - "cutting-edge"
+  - "I know you're busy"
+  - "pick your brain"
+
+sender:
+  name: Anderson Hirota
+  brand: GTM Systems Lab
+  offer: >-
+    Agentic GTM systems architecture — designs and ships agent systems
+    (account research agents, signal monitors, outbound governance) for
+    B2B SaaS GTM teams. Former Partner & Head of BI at a R$16B+ wealth
+    management firm; stack: Clay, n8n, Claude, LangGraph, CrewAI.
+  cta: a 20-minute call this week or next

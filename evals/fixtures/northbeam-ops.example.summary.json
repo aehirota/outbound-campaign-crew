@@ -1,0 +1,36 @@
+{
+  "_synthetic": "Fictional account. Hand-written in ARA summary.json shape as a mid-fit golden that clears the gate with margin to spare on neither side.",
+  "domain": "northbeam-ops.example",
+  "icp_fit": {
+    "score": 2.5,
+    "stage_guess": "Series A",
+    "sector_guess": "B2B SaaS - HR Tech",
+    "confidence": 0.7,
+    "disqualifiers_hit": [],
+    "override_reasoning": "",
+    "evidence": [
+      "Closed a $12M Series A in November 2025",
+      "Sales Ops Manager job posting (April 2026) mentions HubSpot administration and 'exploring AI tooling' — no dedicated GTM Engineer role yet",
+      "Founder-led sales transitioning to a first AE team of 3, per a March 2026 hiring announcement"
+    ]
+  },
+  "gtm_maturity": {
+    "funding_stage": "series-a",
+    "revops_maturity": 2.0,
+    "ai_posture": "curious",
+    "icp_clarity": 2.5,
+    "pitch_hooks": [
+      "First sales hires landing now — the window to set up governed GTM systems before bad habits calcify",
+      "The Sales Ops JD's 'exploring AI tooling' line signals budget intent without in-house expertise"
+    ],
+    "disqualifiers": [],
+    "confidence": 0.7
+  },
+  "critique": {
+    "final_score": 4.0,
+    "iterations_used": 2,
+    "unresolved_gaps": [
+      "icp_buyer_authority_unclear"
+    ]
+  }
+}

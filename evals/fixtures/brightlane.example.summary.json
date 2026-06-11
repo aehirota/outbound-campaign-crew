@@ -1,0 +1,36 @@
+{
+  "_synthetic": "Fictional account. Hand-written in ARA summary.json shape to give the eval a strong-fit golden; the three real fixtures available at build time were all out-of-ICP refusal cases.",
+  "domain": "brightlane.example",
+  "icp_fit": {
+    "score": 4.5,
+    "stage_guess": "Series B",
+    "sector_guess": "B2B SaaS - Logistics Tech",
+    "confidence": 0.9,
+    "disqualifiers_hit": [],
+    "override_reasoning": "",
+    "evidence": [
+      "Raised a $40M Series B in January 2026 led by a growth fund, with GTM headcount expansion named as a use of funds",
+      "Live GTM Engineer job posting (May 2026) asking for Clay, HubSpot, and LLM workflow experience",
+      "Head of RevOps posted in April 2026 about consolidating a fragmented stack (HubSpot, Clay, Outreach, two enrichment vendors) into a governed pipeline",
+      "Outbound team of 8 SDRs with a stated plan to reach 15 by Q4 2026 without linear headcount cost growth"
+    ]
+  },
+  "gtm_maturity": {
+    "funding_stage": "series-b",
+    "revops_maturity": 3.5,
+    "ai_posture": "experimenting",
+    "icp_clarity": 4.0,
+    "pitch_hooks": [
+      "CRO said on a February 2026 podcast that agentic prospecting pilots produced noisy output they could not audit — direct opening for governance-first agent architecture",
+      "The live GTM Engineer JD plus the RevOps consolidation initiative suggest they are building in-house and need senior architecture guidance, not another tool",
+      "Scaling outbound 8→15 SDRs while flattening cost curve is exactly the multiplier story agentic systems support"
+    ],
+    "disqualifiers": [],
+    "confidence": 0.9
+  },
+  "critique": {
+    "final_score": 4.5,
+    "iterations_used": 1,
+    "unresolved_gaps": []
+  }
+}

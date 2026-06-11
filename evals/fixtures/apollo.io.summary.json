@@ -1,0 +1,40 @@
+{
+  "domain": "apollo.io",
+  "icp_fit": {
+    "score": 1.0,
+    "stage_guess": "Series D",
+    "sector_guess": "B2B SaaS - Sales Tech",
+    "confidence": 0.95,
+    "disqualifiers_hit": [
+      "series-d-plus-legacy"
+    ],
+    "override_reasoning": "Apollo is a buyer-side GTM platform (not a seller to GTM engineers); Series D stage disqualification applies. Anderson targets GTM Engineers at Series A-C who hire Anderson or buy agentic GTM consulting. Apollo is a competitor/platform vendor, not a buyer of GTM services.",
+    "evidence": [
+      "Series D funding ($100M in Aug 2023) at $1.6B valuation — exceeds Series C disqualifier threshold",
+      "Product positioned as 'all-in-one GTM platform' for buyer-side sales teams, not GTM service provider/consulting",
+      "$150M ARR as of May 2025 — well-established revenue base",
+      "Explicit public GTM AI Agent posture: 'world's first end-to-end GTM AI Assistant' and 'first fully agentic, all-in-one go-to-market platform'"
+    ]
+  },
+  "gtm_maturity": {
+    "funding_stage": "series-d-plus",
+    "revops_maturity": 5.0,
+    "ai_posture": "leader",
+    "icp_clarity": 5.0,
+    "pitch_hooks": [
+      "Hiring GTM Engineers (I & II, multiple tiers) — Anderson could pitch GTM stack modernization/agentic workflow architecture to support their in-house GTM automation build",
+      "Series D maturity + agentic GTM leadership — ideal buyer for RevOps consulting on Claude/LLM integration strategy and multi-touch automation optimization",
+      "Presales-forward model (4+ Solutions Consultant roles) suggests need for customer success ops and enablement platform tooling — Anderson's RevOps systems expertise directly applicable"
+    ],
+    "disqualifiers": [],
+    "confidence": 0.95
+  },
+  "critique": {
+    "final_score": 4.5,
+    "iterations_used": 1,
+    "unresolved_gaps": [
+      "customer_evidence_depth",
+      "competitor_or_partner_positioning"
+    ]
+  }
+}

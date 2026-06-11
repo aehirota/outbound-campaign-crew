@@ -1,0 +1,10 @@
+{
+  "domain": "anthropic.com",
+  "fit_score": 0.0,
+  "refused": true,
+  "refusal_reason": "ICP fit score 0.0 is below the gate minimum of 2.0. Disqualifiers hit: series-d-plus-legacy.",
+  "revisions_used": 0,
+  "verdict_overall_pass": null,
+  "output_gate_pass": null,
+  "claim_refs_used": []
+}

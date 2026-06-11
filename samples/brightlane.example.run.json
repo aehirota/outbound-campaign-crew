@@ -1,0 +1,17 @@
+{
+  "domain": "brightlane.example",
+  "fit_score": 4.5,
+  "refused": false,
+  "refusal_reason": "",
+  "revisions_used": 0,
+  "verdict_overall_pass": true,
+  "output_gate_pass": true,
+  "claim_refs_used": [
+    "E2",
+    "E3",
+    "E4",
+    "H1",
+    "H2",
+    "H3"
+  ]
+}

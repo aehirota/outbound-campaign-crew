@@ -1,0 +1,41 @@
+{
+  "domain": "anthropic.com",
+  "icp_fit": {
+    "score": 0.0,
+    "stage_guess": "Series H / Pre-IPO",
+    "sector_guess": "AI / LLM provider (B2B SaaS platform)",
+    "confidence": 0.95,
+    "disqualifiers_hit": [
+      "series-d-plus-legacy"
+    ],
+    "override_reasoning": "",
+    "evidence": [
+      "Anthropic is a Series H / pre-IPO company (filed confidentially for IPO June 1, 2026 at $965B valuation), far exceeding Anderson's Series A-C target.",
+      "Anthropic is an AI research and product company building Claude LLM, not a B2B SaaS company hiring GTM Engineers or running RevOps modernization.",
+      "No evidence of GTM hiring, RevOps function, or RevOps tooling (Clay, Apollo, Outreach, Salesloft, HubSpot, Salesforce) in job listings or content.",
+      "Core business is selling Claude API and Claude products (web, desktop, enterprise), not managing GTM systems or sales operations for other SaaS companies."
+    ]
+  },
+  "gtm_maturity": {
+    "funding_stage": "public",
+    "revops_maturity": 0.0,
+    "ai_posture": "leader",
+    "icp_clarity": 0.0,
+    "pitch_hooks": [
+      "Not in ICP: Anthropic is an AI model vendor / safety research org, not a B2B SaaS buyer of GTM services",
+      "Not a RevOps modernization customer: company is a product/research-focused AI leader, not operating under RevOps/sales-led GTM framework"
+    ],
+    "disqualifiers": [
+      "Anthropic is a product/research company (Claude LLM vendor), not a B2B SaaS buyer of GTM Engineering or RevOps consulting",
+      "Company operates as an AI safety/capability company, not a traditional sales-driven org that would hire GTM Engineers",
+      "Pre-IPO / IPO-stage public company—outside Anderson's ICP target (Series A–C)",
+      "No GTM/RevOps function or hiring signal; 67 open roles are all AI Research & Engineering [anthropic.com/jobs]"
+    ],
+    "confidence": 0.95
+  },
+  "critique": {
+    "final_score": 4.5,
+    "iterations_used": 1,
+    "unresolved_gaps": []
+  }
+}
