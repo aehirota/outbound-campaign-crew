@@ -56,7 +56,7 @@ python evals/eval_runner.py              # 4 goldens, ~$0.20–0.40
 python evals/eval_runner.py --skip-llm   # refusal goldens only, $0
 ```
 
-The eval doesn't grade the copy's charm — it greps for governance violations: refusal behavior, ref resolution, cross-touch reuse, budgets, banned phrases, the revision cap. Every check is deterministic and re-verified from disk artifacts, trusting neither the guardrails nor the crew. See [evals/rubric.md](evals/rubric.md). Exit code is the contract an [eval-watch](https://github.com/aehirota/eval-watch) adapter wraps (fast-follow).
+The eval doesn't grade the copy's charm — it greps for governance violations: refusal behavior, ref resolution, cross-touch reuse, budgets, banned phrases, the revision cap. Every check is deterministic and re-verified from disk artifacts, trusting neither the guardrails nor the crew. See [evals/rubric.md](evals/rubric.md). Exit code is the contract [eval-watch](https://github.com/aehirota/eval-watch)'s adapter wraps — this repo runs as eval-watch's fourth sibling (first non-LangGraph one) on its monthly cron since v1.1.
 
 ## Design notes
 
